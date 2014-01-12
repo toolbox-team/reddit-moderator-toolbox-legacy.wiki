@@ -5,6 +5,41 @@
           "name": "creesch",
           "notes": [
             {
+              "note": "note%207",
+              "time": 1389561870425,
+              "mod": "creesch",
+              "link": "http://www.reddit.com/r/creesch/comments/1of3oj/more_spam_in_the_theoryofreddit_channel/",
+              "type": "botban"
+            },
+            {
+              "note": "note%206",
+              "time": 1389561862082,
+              "mod": "creesch",
+              "link": "http://www.reddit.com/r/creesch/comments/1of3oj/more_spam_in_the_theoryofreddit_channel/",
+              "type": "permban"
+            },
+            {
+              "note": "note%205",
+              "time": 1389561852863,
+              "mod": "creesch",
+              "link": "http://www.reddit.com/r/creesch/comments/1of3oj/more_spam_in_the_theoryofreddit_channel/",
+              "type": "ban"
+            },
+            {
+              "note": "note%204",
+              "time": 1389561843254,
+              "mod": "creesch",
+              "link": "http://www.reddit.com/r/creesch/comments/1of3oj/more_spam_in_the_theoryofreddit_channel/",
+              "type": "spamwarn"
+            },
+            {
+              "note": "note%203",
+              "time": 1389561827300,
+              "mod": "creesch",
+              "link": "http://www.reddit.com/r/creesch/comments/1of3oj/more_spam_in_the_theoryofreddit_channel/",
+              "type": "spamwarn"
+            },
+            {
               "note": "note%202",
               "time": 1389561613676,
               "mod": "creesch",
