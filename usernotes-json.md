@@ -1,6 +1,8 @@
 Usernotes are stored in /r/subreddit/wiki/usernotes
 Any implementation where this page is created or modified should include setting the page to be visible for moderators only. 
 
+# The version below is outdated! We are on version 4 of the schema
+
     {
       "ver": 2,
       "users": [
