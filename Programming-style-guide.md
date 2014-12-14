@@ -15,3 +15,7 @@ Example:
      var variable = '<div class="class">content</div>' 
 
 This is purely style based, but it is nice if it is the same everywhere. 
+
+### If statements longer than one line need to be bracketed. 
+
+If you make it two lines without brackets you **will** be fed to the bear. 
