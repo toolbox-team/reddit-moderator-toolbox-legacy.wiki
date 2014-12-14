@@ -18,4 +18,13 @@ This is purely style based, but it is nice if it is the same everywhere.
 
 ### If statements longer than one line need to be bracketed. 
 
+Allowed:
+
+    if (notEnabled) return;
+
+Not allowed:
+
+    if (notEnabled)
+        return;
+
 If you make it two lines without brackets you **will** be fed to the bear. 
