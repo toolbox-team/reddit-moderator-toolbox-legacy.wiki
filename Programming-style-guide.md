@@ -27,4 +27,11 @@ Not allowed:
     if (notEnabled)
         return;
 
+Bear food:
+
+   if (notEnabled)
+     return;
+   else
+     run();
+
 If you make it two lines without brackets you **will** be fed to the bear. 
