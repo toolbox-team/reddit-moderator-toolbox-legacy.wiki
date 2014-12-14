@@ -1,6 +1,6 @@
 # Execution Flow
 
-`var TB` in `tbobject.js` is the new core extension object. It contains all methods (or at least references to them) and data needed to run the extension. It gets initialized right after `var TBUtils`, and includes a reference to `TBUtils` (`TB.utils`).
+`var TB` in `tbmodule.js` is the new core extension object. It contains all methods (or at least references to them) and data needed to run the extension. It gets initialized right after `var TBUtils`, and includes a reference to `TBUtils` (`TB.utils`).
 
 ## Module Creation
 
