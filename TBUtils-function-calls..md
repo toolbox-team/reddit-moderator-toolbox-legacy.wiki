@@ -9,11 +9,11 @@ The public variables defined are mostly used to determine certain states like wh
 
 ### Time functions. 
 
-###### TBUtils.minutesToMilliseconds
+##### TBUtils.minutesToMilliseconds
 
 Feed this thing a javascript epoch and it will return minutes. 
 
-###### TBUtils.timeConverterISO 
+##### TBUtils.timeConverterISO 
 
 Feed this thing an UNIX timestamp (reddit provides those in the api) and it will return the time and date in ISO format. 
 
@@ -24,11 +24,11 @@ Feed this thing a UNIX timestamp and it will return a human readable (assuming y
 
 ### Misc 
 
-###### TBUtils.title_to_url
+##### TBUtils.title_to_url
 
 This handy little function will make a text suitable for usage in urls. It is used to construct urls like you see them on reddit. 
 
-###### TBUtils.template
+##### TBUtils.template
 
 Handy little template function. Example:  
 
