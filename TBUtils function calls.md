@@ -21,6 +21,9 @@ Feed this thing an UNIX timestamp (reddit provides those in the api) and it will
 
 Feed this thing a UNIX timestamp and it will return a human readable (assuming you use commie EURO time) time. 
 
+##### TBUtils.humaniseDays
+
+Converts day INT to x days, x weeks and x months.
 
 ### Misc 
 
@@ -38,5 +41,94 @@ Handy little template function. Example:
                     'link_id': '2kwx2o'
                 });
 
+##### TBUtils.sortBy
+
+Some sort of sorting 
+
+##### TBUtils.saneSort
+
+Because normal .sort() is case sensitive.
+
+##### TBUtils.saneSortAs
+
+Ascending sane sort
+
+##### TBUtils.replaceTokens
+
+Replace single bracket tokens based on context. 
+
+##### TBUtils.forEachChunked
+
+Prevent page lock while parsing things.  (stolen from RES)
+
+### TBUtils.getThingInfo 
+
+This one is special, so it gets to have its own category. 
+
+### Reddit api cals
+
+##### TBUtils.unescapeJSON
+
+reddit HTML encodes all of their JSON responses, we need to HTMLdecode them before parsing.
 
 
+##### TBUtils.getModSubs
+
+##### TBUtils.postToWiki
+
+##### TBUtils.readFromWiki
+
+##### TBUtils.redditLogin
+
+##### TBUtils.getBanState
+
+##### TBUtils.flairPost
+
+##### TBUtils.flairUser
+
+##### TBUtils.friendUser
+
+##### TBUtils.unfriendUser
+
+##### TBUtils.distinguishThing
+
+##### TBUtils.approveThing
+
+##### TBUtils.removeThing
+
+##### TBUtils.postComment 
+
+##### TBUtils.postLink 
+
+##### TBUtils.sendMessage
+
+##### TBUtils.sendPM 
+
+##### TBUtils.markMessageRead 
+
+##### TBUtils.aboutUser 
+
+
+#### Toolbox specific api calls.
+
+##### TBUtils.exportSettings
+
+##### TBUtils.importSettings
+
+##### TBUtils.getReasonsFromCSS 
+
+### Utility methods
+
+##### TBUtils.removeQuotes 
+
+##### TBUtils.stringToColor
+
+##### TBUtils.compressHTML
+
+##### TBUtils.addToSiteTaable 
+
+##### TBUtils.htmlEncode
+
+##### TBUtils.htmlDecode
+
+##### TBUtils.clearCache
