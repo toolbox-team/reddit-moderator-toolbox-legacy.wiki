@@ -2,7 +2,9 @@ TBui contains all UI elements (who would have guessed) starting with all the ima
 
 
 
-### TBui.standardColors
+##### TBui.standardColors
+
+Colors as used by usernotes. 
 
 ### HTML generation
 
