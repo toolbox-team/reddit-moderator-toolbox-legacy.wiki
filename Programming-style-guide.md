@@ -29,9 +29,9 @@ Not allowed:
 
 Bear food:
 
-   if (notEnabled)
-     return;
-   else
-     run();
+    if (notEnabled)
+        return;
+    else
+        run();
 
 If you make it two lines without brackets you **will** be fed to the bear. 
