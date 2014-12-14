@@ -1,4 +1,4 @@
-This will once contain an entire guideline, but for now it is just notes so we don't forget about them when we write the actually guideline. 
+This will one day contain an entire style guide, but for now it is just notes so we don't forget about them when we write the actually guideline. 
 
 ### When you need to store variable in elements use the data-<name> attribute. 
 
