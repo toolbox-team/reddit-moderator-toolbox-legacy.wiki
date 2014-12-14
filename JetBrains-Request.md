@@ -1,1 +1,0 @@
-Creesch is indeed the person requesting the os license.
