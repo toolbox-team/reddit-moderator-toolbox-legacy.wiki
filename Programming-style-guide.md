@@ -35,3 +35,29 @@ Bear food:
         run();
 
 If you make it two lines without brackets you **will** be fed to the bear. 
+
+#### jQuery variables should be preceded by $
+
+You should clearly mark variables which contain jQuery objects by preceding the name with "$". For example, in Mod Button, we have `$popup`, which is a jQuery object referencing the current `.mod-popup` object.
+
+
+### objects should only be converted jQuery objects once. 
+
+Bad:
+
+    foo.each(function() {
+        $(this).jqueryBar();
+        $(this).jqueryBaz();
+        this.nativeBar()
+    });
+
+This converts the object to a jquery object twice.
+
+Good:  
+
+    foo.each(function() {
+        $this = $(this);
+        $this.jqueryBar();
+        $this.jqueryBaz();
+        this.nativeBar();
+    });
