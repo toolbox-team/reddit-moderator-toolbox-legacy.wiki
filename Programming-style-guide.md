@@ -1,4 +1,8 @@
-This will one day contain an entire style guide, but for now it is just notes so we don't forget about them when we write the actually guideline. 
+Since toolbox is a project that receives contributions from multiple people from various programming backgrounds it is important to be aware of style conventions. This document's aim is to make it easier for someone who starts work on toolbox to familiarize themselves with the style conventions agreed upon in toolbox. 
+
+**Note:** Toolbox still contains a lot of code not following the below guidelines, this is partially why this document was created. When in doubt this document outranks any current code in toolbox. 
+
+**Note2:** This document is a work in progress and in that regard not complete. If you feel that something is missing or should be added bring it up on irc or /r/tb_dev. 
 
 ### When you need to store variable in elements use the data-<name> attribute. 
 
