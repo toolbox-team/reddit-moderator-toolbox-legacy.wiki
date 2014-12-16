@@ -42,6 +42,10 @@ Usage example:
 
 Generates the html for a toolbox big overlay window. 
 
+Example of an overlay window in toolbox: 
+
+![overlay window](http://i.imgur.com/CSBEIhj.png)
+
 Usage example:
 
         $overlay = TB.ui.overlay (
