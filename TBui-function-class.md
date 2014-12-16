@@ -38,7 +38,8 @@ Usage example:
 
 Generates the html for a toolbox big overlay window. 
 
-Usage
+Usage example:
+
         $overlay = TB.ui.overlay (
             'Overlay title',
             [
