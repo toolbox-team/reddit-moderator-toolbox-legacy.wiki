@@ -12,6 +12,10 @@ Colors as used by usernotes.
 
 Generates the html for a toolbox popup window. 
 
+Example of a popup in toolbox:
+
+![popup](http://i.imgur.com/3Vr0Wrl.png)
+
 Usage example: 
 
         $popup = TB.ui.popup(
