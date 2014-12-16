@@ -68,11 +68,13 @@ Usage example:
             'class-for-overlay' // class
         ).appendTo('body');
 
-### Selecting stuff
+### Selection UI
  
 ##### TBui.selectSingular
 
 ##### TBui.selectMultiple
+
+Generates a generic multiple selection UI with two dropdown menus, like the one in Mod Button.
 
 
 ### Feedback methods 
