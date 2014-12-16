@@ -60,7 +60,7 @@ This converts the object to a jquery object twice.
 Good:  
 
     foo.each(function() {
-        $this = $(this);
+        var $this = $(this);
         $this.jqueryBar();
         $this.jqueryBaz();
         this.nativeBar();
