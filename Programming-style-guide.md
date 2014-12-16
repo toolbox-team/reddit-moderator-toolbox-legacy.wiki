@@ -12,7 +12,7 @@ Example:
 
 You should **not** use classes and ids for this. 
 
-### use single quotes for all javascript stuff and double quotes for html in variables. 
+### Use single quotes for all javascript stuff and double quotes for html in variables. 
 
 Example:
 
