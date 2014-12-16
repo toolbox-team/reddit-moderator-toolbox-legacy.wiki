@@ -1,10 +1,10 @@
 # Execution Flow
 
-`var TB` in `tbmodule.js` is the new core extension object. It contains all methods (or at least references to them) and data needed to run the extension. It gets initialized right after `var TBUtils`, and includes a reference to `TBUtils` (`TB.utils`).
+`var TB` in `tbmodule.js` is the core extension object. It contains all methods (or at least references to them) and data needed to run the extension. It gets initialized right after `var TBUtils`, and includes a reference to `TBUtils` (`TB.utils`).
 
 ## Module Creation
 
-An extension is created by creating a new instance of the `TB.Module` object. You must pass in a full proper name, in Title Caps, e.g. `var modButton = new TB.Module('Mod Button', '0.1');` (and you must use the `new` keyword). By default, this full name is used to derive a short name (`Module.shortname`) with whitespace stripped, which is used in numerous places to identify the module, including as the module key in calls for settings and storage. This short name can be manually set to something different, simply set `Module.shortname = 'NewShortName'. Please don't do this; just make the names match, *including capitalization*.
+An extension is created by creating a new instance of the `TB.Module` object. You must pass in a full proper name, in Title Caps, e.g. `var modButton = new TB.Module('Mod Button');` (and you must use the `new` keyword). By default, this full name is used to derive a short name (`Module.shortname`) with whitespace stripped, which is used in numerous places to identify the module, including as the module key in calls for settings and storage. This short name can be manually set to something different, simply set `Module.shortname = 'NewShortName'. Please don't do this; just make the names match, *including capitalization*.
 
 You then create all of that extension's functions, data attributes, etc. as properties of the new `TB.Module` object instance. The execution entry point into the module is called `init()`; this is what gets called if the module is enabled. For basic porting, it should be possible to simply stick a module's existing code into the new module structure's `init()`, and then helper functions and such can be ported over as time permits.
 
@@ -36,15 +36,13 @@ By default, a `TB.Module` instance is configured with the beta flag, which means
 
 To let a module know about a setting, simply call `Module.register_setting()`; the first argument is the name, the second argument is an object as above.
 
-Best practice is to use the `Module.setting()` convenience method, which should allow you to write `this.setting('name', value)` inside a module and not have to worry about the module's key or the setting's default value. Check out [`tbobject.js:173`](https://github.com/creesch/reddit-moderator-toolbox/blob/master/tbobject.js#L173) for the definition; it's really important that you get the module's name correct so that `Module.shortname` matches the module's key in LocalStorage. If it doesn't, you can override `Module.shortname` in your module with the correct value, e.g. `modButton.shortname = 'ModButton';`.
+Best practice is to use the `Module.setting()` convenience method, which should allow you to write `this.setting('name', value)` inside a module and not have to worry about the module's key or the setting's default value. Check out [`tbmodule.js:173`](https://github.com/creesch/reddit-moderator-toolbox/blob/master/tbmodule.js#L173) for the definition; it's really important that you get the module's name correct so that `Module.shortname` matches the module's key in LocalStorage. If it doesn't, you can override `Module.shortname` in your module with the correct value, e.g. `modButton.shortname = 'ModButton';`.
 
 ## Settings Injection
 
-`TB.injectSettings()` handles the automatic generation of settings dialogs, including their save handlers, for the Toolbox Settings dialog. It gets called in `notifier.js` when the Toolbox Settings dialog is generated, loops through a module's registered settings, and generates the settings `<input>` elements along with a `click` event handler which, using some jQuery magic provided by `jQuery.bindFirst()`, parses and saves the injected settings from new modules before the page is reloaded by `notifier.js` upon settings save.
+`TB.injectSettings()` handles the automatic generation of settings dialogs, including their save handlers, for the Toolbox Settings dialog. It gets called in `modbar.js` when the Toolbox Settings dialog is generated, loops through a module's registered settings, and generates the settings `<input>` elements along with a `click` event handler which, using some jQuery magic provided by `jQuery.bindFirst()`, parses and saves the injected settings from new modules before the page is reloaded by `modbar.js` upon settings save.
 
 Here, again, the order of settings is not guaranteed (why JS doesn't have an ordered dict type object is beyond me...), so I'm planning to rewrite that.
-
-Once everything has been ported, I have some plans for the Toolbox Settings dialog: http://imgur.com/8CqoaPS
 
 # Module Structure, Conventions
 
@@ -60,16 +58,12 @@ A module's main code, to be called on page load, should be placed in `Module.ini
 
 # UI Generators
 
-UI generators and utility methods are stored in `TB.ui` (aka `TBui`, from `tbui,js`). Currently there are only two generator methods:
+UI generators and utility methods are stored in `TB.ui` (aka `TBui`, from `tbui,js`). Currently there are three generator methods:
 
 `TB.ui.popup()` generates popup dialogs (with optional tabs) like the Mod Button, User Tagger, etc. See those modules for usage examples.
 
+`TB.ui.overlay()` generates window overlays (with optional tabs) like used in config.js for subreddid toolbox settings. 
+
 `TB.ui.selectMultiple()` generates a generic multiple selection UI with two dropdown menus, like the one in Mod Button.
 
-Ideally, I'd like to figure out a way to abstract the HTML generators from `TB.injectSettings()` into `TB.ui` so they can be accessed by individual modules, like Mod Button now accesses the `selectMultiple()` generator. But, since some of these things are so damn simple, I don't know if it's worthwhile.
-
-# Wrapping Up
-
-For functional module examples, have a gander at `stattittab.js`, `modbutton.js`, and `historybutton.js`, which I've already ported, as well as `syntax.js` which /u/creesch ported.
-
-I think that about covers it.
+A more comprehensive explantion of all generators and utility methods can be found on the [TBui function class page](https://github.com/creesch/reddit-moderator-toolbox/wiki/TBui-function-class).
