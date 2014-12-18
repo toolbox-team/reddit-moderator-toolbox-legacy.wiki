@@ -22,6 +22,7 @@ I recommend against putting any extension logic into the Toolbox object, or into
 
 A module's settings allows us to specify a single default value, which is then picked up by the `Module.setting()` convenience method. You can also specify that a given setting should only be shown in beta mode (and/or developer mode, whatever that means), that a setting should be hidden altogether, what the text that goes next to the setting input should say, and what type of data it contains (which impacts how it's parsed and what `<input>` type is generated. At a minimum, every module has at least a setting called "enabled", example:
 
+```javascript
         "enabled", { // this one serves as an example as well as the absolute minimum setting that every module has
             "type": "boolean", 
             "default": false,
@@ -29,6 +30,7 @@ A module's settings allows us to specify a single default value, which is then p
             "hidden": false, // optional
             "title": "Enable " + this.name + "."
         }
+```
 
 You don't need to specify this setting, and you probably shouldn't change any of its values :P except to set the module enabled by default.
 
