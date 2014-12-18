@@ -35,11 +35,13 @@ This handy little function will make a text suitable for usage in urls. It is us
 
 Handy little template function. Example:  
 
+```javascript
         TBUtils.template('/r/{{subreddit}}/comments/{{link_id}}/{{title}}/', {
                     'subreddit': 'toolbox',
                     'title':  title_to_url('this is a title we pulled from a post),
                     'link_id': '2kwx2o'
                 });
+```
 
 ##### TBUtils.sortBy
 
