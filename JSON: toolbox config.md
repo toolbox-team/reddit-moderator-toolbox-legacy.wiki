@@ -1,5 +1,6 @@
 This data is stored in /r/subreddit/wiki/toolbox
 
+```json
     {
       "ver": 1,
       "domainTags": "",
@@ -23,3 +24,4 @@ This data is stored in /r/subreddit/wiki/toolbox
       },
       "modMacros": ""
     }
+```
