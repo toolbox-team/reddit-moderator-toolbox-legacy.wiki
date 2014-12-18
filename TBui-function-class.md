@@ -18,6 +18,7 @@ Example of a popup in toolbox:
 
 Usage example: 
 
+```javascript
         $popup = TB.ui.popup(
             'Popup title',
             [
@@ -37,6 +38,7 @@ Usage example:
             '', // possible meta data to be added to the popup. 
             'class-for-popup' // class
         ).appendTo('body');
+```
 
 ##### TBui.overlay 
 
@@ -48,6 +50,7 @@ Example of an overlay window in toolbox:
 
 Usage example:
 
+```javascript
         $overlay = TB.ui.overlay (
             'Overlay title',
             [
@@ -67,6 +70,7 @@ Usage example:
             '', // possible meta data to be added to the popup. 
             'class-for-overlay' // class
         ).appendTo('body');
+```
 
 ### Selection UI
  
