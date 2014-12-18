@@ -8,7 +8,9 @@ Since toolbox is a project that receives contributions from multiple people from
 
 Example: 
 
+```html
       <span class="whatever" data-variablename="your important data">hi!</span> 
+```
 
 You should **not** use classes and ids for this. 
 
@@ -16,7 +18,9 @@ You should **not** use classes and ids for this.
 
 Example:
 
+```javascript
      var variable = '<div class="class">content</div>' 
+```
 
 This is purely style based, but it is nice if it is the same everywhere. 
 
@@ -24,19 +28,25 @@ This is purely style based, but it is nice if it is the same everywhere.
 
 Allowed:
 
+```javascript
     if (notEnabled) return;
+```
 
 Not allowed:
 
+```javascript
     if (notEnabled)
         return;
+```
 
 Bear food:
 
+```javascript
     if (notEnabled)
         return;
     else
         run();
+```
 
 If you make it two lines without brackets you **will** be fed to the bear. 
 
@@ -49,19 +59,23 @@ You should clearly mark variables which contain jQuery objects by preceding the 
 
 Bad:
 
+```javascript
     foo.each(function() {
         $(this).jqueryBar();
         $(this).jqueryBaz();
         this.nativeBar()
     });
+```
 
 This converts the object to a jquery object twice.
 
 Good:  
 
+```javascript
     foo.each(function() {
         var $this = $(this);
         $this.jqueryBar();
         $this.jqueryBaz();
         this.nativeBar();
     });
+```
