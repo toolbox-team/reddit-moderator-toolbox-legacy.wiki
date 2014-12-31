@@ -4,7 +4,7 @@ Since toolbox is a project that receives contributions from multiple people from
 
 **Note2:** This document is a work in progress and in that regard not complete. If you feel that something is missing or should be added bring it up on irc or /r/tb_dev. 
 
-Style Notes:
+### Style Notes:
 - Max right-margin for line breaks is 200 columns.  Not 80, not 100.
 - TB uses spaces not tabs.  Tabs will get you killed.  
 
