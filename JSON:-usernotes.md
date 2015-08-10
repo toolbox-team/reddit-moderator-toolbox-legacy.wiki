@@ -4,4 +4,15 @@ Any implementation where this page is created or modified should include setting
 Current schema version is 6. 
 
 
-      JSON example should be here.
+`{  `
+   `"ver":6,`
+   `"constants":{  `
+      `"users":[  `
+         `"creesch"`
+      `],`
+      `"warnings":[  `
+         `"none"`
+      `]`
+   `},`
+   `"blob":"eJyrVkouSk0tTs5QsqpWyitWsooGUkpWSiEZmcUKQJSokJdfkqqko1SiZGVoYmxpZGhuZmmqo5SrZGWgo5QDVJmjY2SQZp6ZA1RTDhSsja2tBQA4HBgB"`
+`}`
