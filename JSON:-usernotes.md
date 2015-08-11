@@ -29,7 +29,7 @@ Current schema version is **6**. Supported read-only schema versions are 4-5.
     "TheEnigmaBlade": {
         "ns": [
             {
-                "n": "test",
+                "n": "The coolest toolbox dev",
                 "t": 1430842947,
                 "m": 0,
                 "l": "l,2oaecb",
@@ -48,7 +48,7 @@ Current schema version is **6**. Supported read-only schema versions are 4-5.
 - `constants`: For storing mod names and note types
   - `users`: An array of mod username constants
   - `warnings`: An array of note type constants
-- `blob`: A base64-encoded and zlib-compressed JSON object containing note data
+- `blob`: A base64-encoded and zlib-compressed json object containing note data
 
 The `blob` is decompressed into the `data` object used in schema 5, which is the format used internally by toolbox (see [the source code](https://github.com/creesch/reddit-moderator-toolbox/blob/master/modules/usernotes.js#L789) for more information). This object contains a set of notes objects associated with noted users' names.
 
@@ -60,7 +60,7 @@ The `blob` is decompressed into the `data` object used in schema 5, which is the
 
 - `n`: The note text, short for "note"
 - `l`: The thing information to which the note links, short for "link"
-- `t`: The time the note was made in **seconds** (schema <= 4 use milliseconds), short for "time"
+- `t`: The time the note was made in **seconds** (schema 4 uses milliseconds), short for "time"
 - `m`: An index from the `users` constants array, short for "mod"
 - `w`: An index from the `warnings` constants array, short for "warning" ("type" used internally)
 
