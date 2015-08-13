@@ -14,7 +14,7 @@ Current schema version is **6**. Supported read-only schema versions are 4-5.
     "ver":6,
     "constants": {  
         "users": [  
-            "creesch"
+            "creesch", "TheEnigmaBlade"
         ],
         "warnings": [  
             "none"
@@ -35,6 +35,17 @@ Current schema version is **6**. Supported read-only schema versions are 4-5.
                 "t": 1430842947,
                 "m": 0,
                 "l": "l,2oaecb",
+                "w": 0
+            }
+        ]
+    },
+    "agentlame": {
+        "ns": [
+            {
+                "n": "The lamest toolbox dev",
+                "t": 1430856730,
+                "m": 1,
+                "l": "l,25kvck",
                 "w": 0
             }
         ]
