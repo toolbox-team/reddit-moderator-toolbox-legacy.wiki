@@ -17,7 +17,7 @@ Since toolbox is a project that receives contributions from multiple people from
 Example: 
 
 ```html
-      <span class="whatever" data-variablename="your important data">hi!</span> 
+      <span class="tb-whatever" data-variablename="your important data">hi!</span> 
 ```
 
 You should **not** use classes and ids for this. 
@@ -27,7 +27,7 @@ You should **not** use classes and ids for this.
 Example:
 
 ```javascript
-     var variable = '<div class="class">content</div>' 
+     var variable = '<div class="tb-class">content</div>' 
 ```
 
 This is purely style based, but it is nice if it is the same everywhere. 
