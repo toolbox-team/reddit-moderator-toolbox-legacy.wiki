@@ -6,6 +6,7 @@ Since toolbox is a project that receives contributions from multiple people from
 
 ## CSS 
 - When there is a need to reference a external resource (large images) don't use relative urls. They cause issues in both chrome and firefox at times. Just use https. 
+- When introducing elements to the dom always give them class names starting with "tb-" 
 
 ### Style Notes:
 - Max right-margin for line breaks is 200 columns.  Not 80, not 100.
