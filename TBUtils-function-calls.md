@@ -48,7 +48,7 @@ Or more likely
 ```javascript
 var template = '<a href="/r/{{subreddit}}/comments/{{link_id}}/{{title}}/">link</a>';
 
-TBUtils.template(template , {
+var url = TBUtils.template(template , {
     'subreddit': 'toolbox',
     'title':  title_to_url('this is a title we pulled from a post'),
     'link_id': '2kwx2o'
