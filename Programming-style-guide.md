@@ -58,6 +58,12 @@ Bear food:
 
 If you make it two lines without brackets you **will** be fed to the bear. 
 
+```javascript
+    if (notEnabled) return;
+    else run();
+```
+If you do this a bear will rip off your skull and shit down your throat.  
+
 #### jQuery variables should be preceded by $
 
 You should clearly mark variables which contain jQuery objects by preceding the name with "$". For example, in Mod Button, we have `$popup`, which is a jQuery object referencing the current `.mod-popup` object.
