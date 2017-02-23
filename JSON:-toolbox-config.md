@@ -80,6 +80,10 @@ This data is stored in /r/subreddit/wiki/toolbox
 		  "text": "Bot Ban",
 		  "color": "black"
 		}
-	]
+	],
+   "banMacros":{  
+      "banNote":"note with {token}",
+      "banMessage":"Message with {token}"
+   }
 }
 ```
