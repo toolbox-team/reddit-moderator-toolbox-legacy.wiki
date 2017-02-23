@@ -43,6 +43,43 @@ This data is stored in /r/subreddit/wiki/toolbox
       "text": "Please%20try%20resetting%20toolbox%20by%20closing%20all%20reddit%20tabs%20then%20going%20to%20/r/tb_reset",
       "title": "reset toolbox"
     }
-  ]
+  ],
+	"usernoteColors": [
+		{
+		  "key": "good_contributor_changed",
+		  "text": "Good Contributor Changed",
+		  "color": "green"
+		},
+		{
+		  "key": "spamwatch",
+		  "text": "Spam Watch",
+		  "color": "fuchsia"
+		},
+		{
+		  "key": "spamwarn",
+		  "text": "Spam Warning",
+		  "color": "purple"
+		},
+		{
+		  "key": "abusewarn",
+		  "text": "Abuse Warning",
+		  "color": "orange"
+		},
+		{
+		  "key": "ban",
+		  "text": "Ban",
+		  "color": "red"
+		},
+		{
+		  "key": "permban",
+		  "text": "Permanent Ban",
+		  "color": "darkred"
+		},
+		{
+		  "key": "botban",
+		  "text": "Bot Ban",
+		  "color": "black"
+		}
+	]
 }
 ```
