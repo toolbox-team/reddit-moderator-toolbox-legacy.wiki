@@ -68,7 +68,7 @@ By default toolbox will use the below array to determine note type constants.
 However subreddits can define custom types which can be stored in the [toolbox configuration](https://github.com/creesch/reddit-moderator-toolbox/wiki/JSON:-toolbox-config). When the `usernoteColors` array is filled in there it will use that array instead of the default array.
 **Note:** Any usernotes implementation that supports the ability to define custom warnings/usernoteColors should use the default array as basis. For example: when the `gooduser` key is changed to `averageuser` the entire default array should be copied into the toolbox configuration json, not just the changed array value. 
 
-```json
+```
 [
     {key: 'gooduser', color: 'green', text: 'Good Contributor'},
     {key: 'spamwatch', color: 'fuchsia', text: 'Spam Watch'},
