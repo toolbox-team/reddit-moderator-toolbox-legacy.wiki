@@ -63,6 +63,25 @@ Current schema version is **6**. Supported read-only schema versions are 4-5.
   - `warnings`: An array of note type constants
 - `blob`: A base64-encoded and zlib-compressed json object containing note data
 
+###### Default&Custom `warnings` array 
+By default toolbox will use the below array to determine note type constants. 
+However subreddits can define custom types which can be stored in the [toolbox configuration](https://github.com/creesch/reddit-moderator-toolbox/wiki/JSON:-toolbox-config). When the `usernoteColors` array is filled in there it will use that array instead of the default array.
+**Note:** Any usernotes implementation that supports the ability to define custom warnings/usernoteColors should use the default array as basis. For example: when the `gooduser` key is changed to `averageuser` the entire default array should be copied into the toolbox configuration json, not just the changed array value. 
+
+```json
+[
+    {key: 'gooduser', color: 'green', text: 'Good Contributor'},
+    {key: 'spamwatch', color: 'fuchsia', text: 'Spam Watch'},
+    {key: 'spamwarn', color: 'purple', text: 'Spam Warning'},
+    {key: 'abusewarn', color: 'orange', text: 'Abuse Warning'},
+    {key: 'ban', color: 'red', text: 'Ban'},
+    {key: 'permban', color: 'darkred', text: 'Permanent Ban'},
+    {key: 'botban', color: 'black', text: 'Bot Ban'}
+]
+```
+
+###### Blob
+
 The `blob` is decompressed into the `data` object used in schema 5, which is the format used internally by toolbox (see [the source code](https://github.com/creesch/reddit-moderator-toolbox/blob/master/modules/usernotes.js#L789) for more information). This object contains a set of notes objects associated with noted users' names.
 
 ##### Notes object structure
