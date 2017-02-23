@@ -87,3 +87,8 @@ This data is stored in /r/subreddit/wiki/toolbox
    }
 }
 ```
+
+
+# usernoteColors 
+
+Note that if usernoteColors is defined these will be used in [usernotes](https://github.com/creesch/reddit-moderator-toolbox/wiki/JSON:-usernotes) instead of the default array.
