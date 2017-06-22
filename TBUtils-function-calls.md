@@ -78,9 +78,10 @@ Prevent page lock while parsing things.  (stolen from RES)
 
 ### TBUtils.getThingInfo 
 
-This one is special, so it gets to have its own category. 
+Reddit has the habit of presenting the same information in a myriad of ways in the DOM. Posts and comments all used to have a class `thing` which explains the name of this function.
+Give this function a `thing` jquery object and it will scrape as much information out of it as possible regardless of the variation. 
 
-### Reddit api cals
+### Reddit api calls
 
 ##### TBUtils.unescapeJSON
 
@@ -89,11 +90,15 @@ reddit HTML encodes all of their JSON responses, we need to HTMLdecode them befo
 
 ##### TBUtils.getModSubs
 
+Gets the subreddits the current user moderates.
+
 ##### TBUtils.postToWiki
 
 ##### TBUtils.readFromWiki
 
 ##### TBUtils.redditLogin
+
+**Depreciated** 
 
 ##### TBUtils.getBanState
 
