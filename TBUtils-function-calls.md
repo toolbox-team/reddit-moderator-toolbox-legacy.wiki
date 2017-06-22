@@ -1,5 +1,6 @@
 TBUtils is one of the core blocks on which toolbox is build. It contains most of functions used to interact with reddit. This page will attempt to explain what each function calls does and how it can be used. 
 
+**Important:** This page is just a quick overview and will not always be entirely up to date, always make sure to check the [live code](https://github.com/creesch/reddit-moderator-toolbox/blob/master/extension/data/tbutils.js). 
 
 ### Public variables
 
