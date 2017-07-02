@@ -27,12 +27,24 @@ You should **not** use classes and ids for this.
 Example:
 
 ```javascript
-     var variable = '<div class="tb-class">content</div>' 
+     const variable = '<div class="tb-class">content</div>' 
 ```
 
-This is purely style based, but it is nice if it is the same everywhere. 
+### Use template literals for multi-line strings and strings containing variables/expressions 
+[MDN page](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Template_literals)
+Examples: 
 
-### If statements longer than one line need to be bracketed. 
+```javascript
+     const multiLine = `string text line 1
+                         string text line 2`;
+
+     const expression =`string text ${expression} string text`
+```
+
+### Use 'let' or 'const' for variable declarations
+**Note:** because of legacy reasons toolbox still uses mostly `var` for variable declarations. These will be converted in the future, newly declared variables should use `let` or `const`. 
+
+### Statements longer than one line need to be bracketed. 
 
 Allowed:
 
